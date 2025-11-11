@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Test reakce</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Test reakce</h1>
+
+    <div id="target" class="target inactive" tabindex="0" aria-label="Cílové pole">
+      <span id="targetText">Stiskni Start</span>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="resetBtn">Resetovat</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span>Nejlepší:</span> <strong id="best">—</strong></div>
+      <div class="stat"><span>Pokusy:</span> <strong id="attempts">0</strong></div>
+      <div class="stat"><span>Průměr:</span> <strong id="average">—</strong></div>
+    </div>
+
+    <footer class="hint">Pokud stisknete dříve než zelené — zobrazí se "Příliš brzy..."</footer>
+  </main>
+
+  <script src="index.js" type="module"></script>
+</body>
+</html>
+
